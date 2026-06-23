@@ -1,0 +1,16 @@
+node_modules
+.DS_Store
+dist
+.vercel
+coverage
+*.tsbuildinfo
+*.local
+.env
+server/.env
+web/dist
+
+# Local knowledge base data
+data/documents.json
+
+# Temporary staging areas for migrations
+_migration_workspace/
